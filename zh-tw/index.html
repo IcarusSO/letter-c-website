@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letter-C｜中小型零售業者的銷售數據分析</title>
+<meta name="description" content="結合互動式分析工具與 AI 輔助分析，讓您更深入掌握自己的生意，找出問題與商機。一次付費，永久使用。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Letter-C">
+<meta property="og:title" content="Letter-C｜中小型零售業者的銷售數據分析">
+<meta property="og:description" content="結合互動式分析工具與 AI 輔助分析，讓您更深入掌握自己的生意，找出問題與商機。一次付費，永久使用。">
+<meta property="og:url" content="https://letter-c.com/zh-tw/">
+<meta property="og:image" content="https://letter-c.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#173349">
+<link rel="canonical" href="https://letter-c.com/zh-tw/">
+<link rel="alternate" hreflang="en" href="https://letter-c.com/">
+<link rel="alternate" hreflang="zh-Hant-TW" href="https://letter-c.com/zh-tw/">
+<link rel="alternate" hreflang="x-default" href="https://letter-c.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+/* Design system: UI/UX Pro Max (commit 95b29e8) "Trust & Authority + Conversion", Minimalism & Swiss Style, dials variance 3 / motion 2 / density 3.
+   Serif headings for authority (Garamond role -> Noto Serif TC), sans body; navy/grey corporate; accent blue for CTA only; radius 4-8px; sharp light shadows.
+   VOICE: a boutique analytics consultancy speaking to a shop owner: calm, sure, plain Taiwan written Chinese
+   IDEA: a well-kept ledger page: quiet grey paper, one deep-navy ink, figures set with care
+   PICTURE: the demo video in a framed window; HTML-drawn report and AI-findings sheets for what you receive
+   COLOUR and TYPE: navy #173349 dominant, steel #527C9A support, paper #F4F6F8 and white; amber #C98A2B only for focus; Noto Sans TC + Inter figures
+   LAYOUT: single page, seven bands, one message per band, content max 1120px, mobile first */
+:root{color-scheme:light dark;
+--bg:light-dark(#FFFFFF,#0C1822);--paper:light-dark(#F4F6F8,#111F2B);--card:light-dark(#FFFFFF,#162836);
+--ink:light-dark(#14222F,#E6EDF3);--muted:light-dark(#5B6B78,#9DB0C0);--line:light-dark(#E2E7EC,#243848);
+--navy:light-dark(#173349,#8FB3CF);--steel:light-dark(#46708D,#7FA4BF);--steel-line:#527C9A;--tint:light-dark(#E7EEF4,#1B3245);
+--up:light-dark(#2E7D5B,#6CCB9C);--down:light-dark(#B5473F,#F08A80);--amber:#C98A2B;
+--zh:'Noto Sans TC',system-ui,sans-serif;--serif:'Noto Serif TC','Noto Sans TC',serif;
+--accent:light-dark(#0369A1,#5CB3E6);--accent-hover:light-dark(#075985,#7CC4EE);--on-accent:light-dark(#FFFFFF,#0C1822);--ring:light-dark(#173349,#8FB3CF);--en:'Inter','Noto Sans TC',system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 var(--zh);overflow-x:clip}
+h1,h2,h3{margin:0;text-wrap:balance;color:var(--navy)}
+h1{font:900 clamp(30px,4.4vw,52px)/1.3 var(--serif);letter-spacing:.02em}
+h2{font:700 clamp(26px,3.4vw,40px)/1.32 var(--serif);letter-spacing:.02em}
+h3{font:700 19px/1.45 var(--zh)}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,120px) 0}
+.paper{background:var(--paper)}
+.kick{display:flex;align-items:center;gap:10px;font:600 14px var(--zh);color:var(--steel);margin-bottom:16px}
+.kick::before{content:"";width:24px;height:2px;background:var(--steel-line)}
+.sub{font-size:clamp(17px,1.7vw,19px);color:var(--muted);max-width:720px;margin-top:16px}
+.n{font-family:var(--en);font-variant-numeric:tabular-nums;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:6px;background:var(--accent);color:var(--on-accent);font:700 16px var(--zh);text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:background-color .2s ease,box-shadow .2s ease}
+.btn:hover{background:var(--accent-hover)}
+.btn:active{transform:translateY(1px)}
+.btn.line{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--navy)}
+.btn.line:hover{background:var(--tint)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+a,summary,button{cursor:pointer}
+.links a,.trylink a,.mail{transition:color .2s ease,border-color .2s ease}
+/* nav */
+nav{position:sticky;top:0;z-index:9;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:700 20px var(--en);color:var(--navy);text-decoration:none}
+.mark{width:30px;height:30px;border-radius:7px;background:var(--navy);color:light-dark(#fff,#0C1822);display:grid;place-items:center;font:700 18px var(--en)}
+.links{display:flex;gap:26px;margin-left:auto}
+.links a{color:var(--muted);text-decoration:none;font-size:15px}.links a:hover{color:var(--navy)}
+nav .btn{min-height:40px;padding:0 18px;font-size:15px}
+/* S1 */
+.hero{padding:clamp(40px,6vw,80px) 0 clamp(48px,6vw,80px);background:linear-gradient(var(--paper),var(--bg))}
+.hero-in{display:grid;gap:clamp(36px,5vw,56px)}
+.hero .window{max-width:1000px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.motto{margin-top:22px;font-size:15px;color:var(--steel)}
+.window{border-radius:8px;background:var(--card);box-shadow:0 1px 2px rgba(15,23,42,.06),0 16px 40px -16px rgba(15,23,42,.22),0 0 0 1px var(--line);overflow:hidden}
+.bar{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.bar i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.bar span{margin-left:auto}
+video{display:block;width:100%;aspect-ratio:16/9;background:#EEF2F6}
+/* S2 */
+.vals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,48px);margin-top:52px}
+.val{border-top:1px solid var(--line);padding-top:24px}
+.val .ic{width:52px;height:52px;border-radius:6px;background:var(--tint);display:grid;place-items:center;margin-bottom:20px}
+.val .ic svg{width:28px;height:28px;stroke:var(--navy);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.val p{margin-top:8px;color:var(--muted);font-size:16px}
+.eg{margin-top:36px;display:flex;gap:18px;align-items:flex-start;background:var(--paper);border-left:4px solid var(--navy);border-radius:0 6px 6px 0;padding:22px 26px;font-size:clamp(16px,1.6vw,18px)}
+.eg .tag{flex:none;font:700 13px var(--zh);color:#fff;background:var(--steel);border-radius:6px;padding:2px 10px;margin-top:3px}
+.eg strong{color:var(--navy)}
+.vals{margin-top:44px}
+/* S3 */
+.get{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:52px}
+.item{background:var(--card);border-radius:8px;box-shadow:0 0 0 1px var(--line);overflow:hidden}
+.item .txt{padding:24px 26px 28px}
+.item .no{font:700 14px var(--en);color:var(--steel)}
+.item p{margin-top:8px;color:var(--muted);font-size:16px}
+.sheet{background:var(--paper);padding:22px;height:250px;display:grid;align-content:start;gap:12px;border-bottom:1px solid var(--line)}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.kpi{background:var(--card);border-radius:6px;padding:8px 10px;box-shadow:0 0 0 1px var(--line)}
+.kpi small{display:block;font-size:11px;color:var(--muted);line-height:1.3}
+.kpi b{font:700 15px var(--en)}
+.kpi em{display:block;font:600 11px var(--en);font-style:normal}
+.u{color:var(--up)}.d{color:var(--down)}
+.chart{background:var(--card);border-radius:6px;box-shadow:0 0 0 1px var(--line);padding:10px 12px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:14px;height:132px}
+.chart svg{width:100%;height:100%}
+.hb{display:grid;gap:6px;align-content:center;font-size:11px;color:var(--muted)}
+.hb div{display:grid;grid-template-columns:4.5em minmax(0,1fr);align-items:center;gap:6px;line-height:1.2}
+.hb i{display:block;height:9px;border-radius:2px;background:var(--steel)}
+.hb i.x{background:var(--down)}
+.report{background:var(--card);border-radius:6px;box-shadow:0 0 0 1px var(--line);padding:14px 16px}
+.report .rh{display:flex;justify-content:space-between;font:700 13px var(--zh);color:var(--navy);border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:6px}
+.report .rh span{font-weight:500;color:var(--muted)}
+.report ol{margin:0;padding-left:1.3em;display:grid;gap:5px;font-size:13px;line-height:1.5}
+.report li::marker{color:var(--steel);font-family:var(--en);font-weight:700}
+.report li small{display:block;color:var(--muted);font-size:11.5px}
+.demo-note{margin-top:14px;font-size:13px;color:var(--muted)}
+.try{margin-top:28px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;background:var(--navy);color:#fff;border-radius:8px;padding:24px 28px}
+.try h3{color:inherit}.try p{color:light-dark(#C3D3E0,#28435A);font-size:15px;margin-top:4px}
+.try .btn{background:#fff;color:#173349}.try .btn:hover{background:var(--tint)}
+.trylink{margin-top:-20px;display:flex;gap:14px;flex-wrap:wrap;align-items:baseline;font-size:15px;color:var(--muted)}
+.trylink a{color:var(--navy);font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--steel)}
+/* S4 */
+.steps{list-style:none;margin:52px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;counter-reset:s}
+.steps li{position:relative;padding-top:64px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--navy);color:light-dark(#fff,#0C1822);font:700 18px/44px var(--en);text-align:center}
+.steps li:not(:last-child)::after{content:'';position:absolute;top:22px;left:56px;right:-12px;height:2px;background:var(--line)}
+.steps p{margin-top:8px;color:var(--muted);font-size:16px}
+.pay{margin-top:48px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 28px;align-items:center;background:var(--card);border-radius:8px;padding:24px 28px;box-shadow:0 0 0 1px var(--line)}
+.pay b{font:900 22px var(--zh);color:var(--navy)}
+.pay p{color:var(--muted);font-size:16px}
+.price{grid-row:span 2;font:700 15px var(--zh);color:var(--steel);border-right:1px solid var(--line);padding-right:28px}
+.price strong{display:block;font:700 28px var(--en);color:var(--navy)}
+.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:44px}
+.plan{background:var(--card);border-radius:8px;padding:30px;box-shadow:0 0 0 1px var(--line);display:flex;flex-direction:column}
+.plan.main{box-shadow:0 0 0 2px var(--navy),0 16px 40px -20px rgba(15,23,42,.25)}
+.plan .for{color:var(--muted);font-size:15px;margin-top:6px}
+.amt{margin:22px 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line);font:700 26px var(--en);color:var(--navy)}
+.amt .lab{display:inline-block;font:700 12px var(--zh);color:#fff;background:var(--steel);border-radius:6px;padding:2px 9px;margin-bottom:8px}
+.amt .n{display:block;font-size:36px;line-height:1.15}
+.amt small{display:block;font:500 14px var(--zh);color:var(--muted)}
+.plan ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:16px}
+.plan li{position:relative;padding-left:28px}
+.plan li::before{content:'';position:absolute;left:2px;top:8px;width:12px;height:7px;border-left:2.5px solid var(--steel);border-bottom:2.5px solid var(--steel);transform:rotate(-45deg)}
+.plan .more{margin:18px 0 24px;font-size:14px;color:var(--muted);flex:1}
+.plan .btn{align-self:flex-start}
+.foot{margin-top:22px;font-size:13px;color:var(--muted);max-width:820px}
+/* S5 */
+.about{display:grid;grid-template-columns:minmax(0,860px);gap:clamp(32px,6vw,80px);align-items:start}
+.about .sub{max-width:none}
+.about blockquote{margin:28px 0 0;padding-left:20px;border-left:3px solid var(--navy);font:600 20px/1.65 var(--serif);color:var(--navy)}
+.founder{background:var(--card);border-radius:8px;padding:28px;box-shadow:0 0 0 1px var(--line)}
+.founder .ph{width:72px;height:72px;border-radius:50%;background:var(--tint);display:grid;place-items:center;color:var(--steel);font:700 28px var(--en);margin-bottom:16px}
+.founder p{color:var(--muted);font-size:16px;margin-top:8px}
+/* S6 */
+.qa{max-width:820px;margin-top:40px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font:700 18px var(--zh);color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';font:500 24px var(--en);color:var(--steel);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding-bottom:22px;color:var(--muted);font-size:16px;max-width:720px}
+/* S7 */
+.cta{background:#173349;color:#fff}
+.cta h2{color:#fff}
+.cta .sub{color:#C3D3E0}
+.cta-in>div{max-width:760px}
+.hint{margin-top:22px;color:#C3D3E0;font-size:15px}
+.mail{display:inline-block;margin-top:26px;font:600 20px var(--en);color:#fff;text-decoration:none;border-bottom:2px solid #5CB3E6;padding-bottom:2px}
+.mail:hover{border-color:#fff}
+form{background:var(--card);color:var(--ink);border-radius:8px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px}
+label{display:grid;gap:6px;font:500 15px var(--zh);align-content:start}
+.full{grid-column:1/-1}
+label i{font-style:normal;color:var(--muted);font-size:13px;font-weight:400}
+input,select,textarea{font:16px var(--zh);color:var(--ink);background:var(--paper);border:1.5px solid transparent;border-radius:6px;padding:11px 14px;min-height:48px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--steel);outline:none;background:var(--card)}
+textarea{min-height:96px;resize:vertical}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px}
+.check input{width:20px;height:20px;min-height:0;flex:none;margin-top:3px;accent-color:#173349}
+.err{color:var(--down);font-size:14px;min-height:1em}
+.ok{display:none}
+form.sent>*{display:none}form.sent .ok{display:block;grid-column:1/-1;text-align:center;padding:24px 8px}
+.ok p{color:var(--muted);font-size:15px;margin-top:8px}
+.ok .btn{margin-top:18px}
+footer{padding:36px 0;font-size:14px;color:var(--muted);background:var(--paper)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.draft{position:fixed;right:14px;bottom:14px;z-index:9;background:var(--amber);color:#2B1A00;font:700 12px var(--zh);padding:6px 12px;border-radius:99px}
+
+@media(max-width:900px){.hero-in,.about,.cta-in{grid-template-columns:minmax(0,1fr)}.get{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.plans{grid-template-columns:minmax(0,1fr)}br.m{display:none}.links{display:none}nav .btn{margin-left:auto}.vals,.steps,form{grid-template-columns:minmax(0,1fr)}.steps li:not(:last-child)::after{display:none}
+ .pay{grid-template-columns:minmax(0,1fr)}.price{grid-row:auto;border-right:0;padding-right:0;border-bottom:1px solid var(--line);padding-bottom:12px}
+ .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.sheet{height:auto}.chart{grid-template-columns:minmax(0,1fr);height:auto}.chart svg{height:70px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.logo{white-space:nowrap}
+@media(max-width:640px){nav .btn{margin-left:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top"><span class="mark">C</span>Letter-C</a>
+  <div class="links"><a href="#value">服務介紹</a><a href="#pricing">方案價格</a><a href="#about">關於我們</a><a href="#faq">常見問題</a></div>
+  <a class="btn" href="#contact">聯絡我們</a>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap hero-in">
+  <div>
+    <p class="kick">中小型零售業者的銷售數據分析服務</p>
+    <h1>快速看透你的生意，<br>AI 幫你找出藏在數字裡的重點。</h1>
+    <p class="sub">結合互動式分析工具與 AI 輔助分析，讓您更深入掌握自己的生意，找出問題與商機。</p>
+    <div class="ctas"><a class="btn" href="#contact">聯絡我們</a><a class="btn line" href="#value">了解服務</a></div>
+    <p class="motto">讓每一家店，都擁有自己的數據分析能力。</p>
+  </div>
+  <div class="window"><div class="bar"><i></i><i></i><i></i><span>產品示範 · 66 秒</span></div>
+    <video controls playsinline preload="none" poster="../assets/poster.jpg" src="../assets/demo-v6.mp4"></video></div>
+  <p class="trylink"><a href="https://app.powerbi.com/view?r=eyJrIjoiM2M4N2U5OTMtNWEyZi00NjUzLTgxMzktZmY4OWMyMGUyNDE1IiwidCI6ImEyZDNmZTZhLTE3MDgtNGY0Ni1hMzc2LWMyMzY2OGY1MTdiYSJ9" target="_blank" rel="noopener">親自試用互動分析工具 ↗</a><span>使用示範資料，免註冊</span></p>
+</div></header>
+
+<section class="band" id="value"><div class="wrap">
+  <p class="kick">我們能為您做什麼</p>
+  <h2>從日常銷售資料，看懂生意的來龍去脈。</h2>
+  <div class="eg"><span class="tag">範例</span><p>營業額成長 <b class="n">23%</b>，毛利率卻從 <b class="n">30.3%</b> 下滑至 <b class="n">26.8%</b>。原因是成長主要來自低毛利商品，而一項高毛利商品的銷售幾乎腰斬。<br><strong>這種只看總數看不出來的變化，Letter-C 會幫您找出來。</strong></p></div>
+  <div class="vals">
+    <div class="val"><span class="ic"><svg viewBox="0 0 24 24"><path d="M4 20V11M10 20V5M16 20v-7M22 20H2"/></svg></span>
+      <h3>掌握整體營運表現</h3><p>營業額、毛利、訂單數，以及不同時期的變化，一頁看清楚。</p></div>
+    <div class="val"><span class="ic"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></span>
+      <h3>找出影響業績的原因</h3><p>哪些商品、品類或門市帶動成長，哪些正在拖累整體表現。</p></div>
+    <div class="val"><span class="ic"><svg viewBox="0 0 24 24"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3"/></svg></span>
+      <h3>發現容易被忽略的機會</h3><p>AI 同時檢查每項商品、每間門市、每段時間，找出值得關注的變化。</p></div>
+  </div>
+</div></section>
+
+<section class="band paper"><div class="wrap">
+  <p class="kick">您會得到什麼</p>
+  <h2>專屬於您的生意分析工具。</h2>
+  <div class="get">
+    <div class="item">
+      <div class="sheet" aria-hidden="true">
+        <div class="kpis">
+          <div class="kpi"><small>營業額</small><b class="n">1.41M</b><em class="u">+23.1%</em></div>
+          <div class="kpi"><small>毛利</small><b class="n">377K</b><em class="u">+9.0%</em></div>
+          <div class="kpi"><small>訂單數</small><b class="n">87K</b><em class="u">+28.1%</em></div>
+          <div class="kpi"><small>毛利率</small><b class="n">26.8%</b><em class="d">−3.5</em></div>
+        </div>
+        <div class="chart">
+          <svg viewBox="0 0 200 100" preserveAspectRatio="none"><path d="M0 70L20 64L40 68L60 52L80 56L100 44L120 48L140 34L160 38L180 26L200 22" fill="none" stroke="#527C9A" stroke-width="2.5" vector-effect="non-scaling-stroke"/><path d="M0 76L20 74L40 77L60 70L80 72L100 68L120 70L140 64L160 66L180 62L200 60" fill="none" stroke="#B9C6D1" stroke-width="2" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/></svg>
+          <div class="hb"><div>玩具<i style="width:90%"></i></div><div>美勞用品<i style="width:70%"></i></div><div>3C 產品<i class="x" style="width:38%"></i></div><div>遊戲<i style="width:52%"></i></div></div>
+        </div>
+      </div>
+      <div class="txt"><span class="no">01</span><h3>互動式銷售分析工具</h3><p>點一下就有答案。自由查看不同時期、商品及門市的表現，即時比較去年同期，依自己的需要深入探索。</p></div>
+    </div>
+    <div class="item">
+      <div class="sheet" aria-hidden="true">
+        <div class="report"><div class="rh">營運分析報告<span>近兩個月</span></div>
+          <ol>
+            <li>營業額成長，毛利率卻下滑<small>成長主要來自低毛利商品</small></li>
+            <li>一項高毛利商品銷售幾乎腰斬<small>對整體毛利影響最大</small></li>
+            <li>3C 品類銷售下滑三成<small>建議查看相關門市及時段</small></li>
+            <li>美勞用品快速成長<small>可留意進貨及促銷安排</small></li>
+          </ol></div>
+      </div>
+      <div class="txt"><span class="no">02</span><h3>個人化營運分析報告</h3><p>根據您實際的銷售資料，由 AI 輔助整理值得關注的發現與建議。每項發現都可以回到分析工具查證。</p></div>
+    </div>
+  </div>
+  <div class="try">
+    <div><h3>親自試用互動分析工具</h3><p>使用示範資料，免註冊，也不需要提供您的銷售資料。建議使用電腦開啟。</p></div>
+    <a class="btn" href="https://app.powerbi.com/view?r=eyJrIjoiM2M4N2U5OTMtNWEyZi00NjUzLTgxMzktZmY4OWMyMGUyNDE1IiwidCI6ImEyZDNmZTZhLTE3MDgtNGY0Ni1hMzc2LWMyMzY2OGY1MTdiYSJ9" target="_blank" rel="noopener">開始試用 ↗</a>
+  </div>
+  <p class="demo-note">以上畫面與範例僅供示意，數字取自公開的玩具零售示範資料。</p>
+</div></section>
+
+<section class="band" id="how"><div class="wrap">
+  <p class="kick">如何開始</p>
+  <h2>簡單三步驟，開始看懂您的生意。</h2>
+  <ol class="steps">
+    <li><h3>與我們聯絡</h3><p>讓我們了解您的生意，以及目前記錄銷售資料的方式。不需要先提供任何資料。</p></li>
+    <li><h3>提供現有銷售資料</h3><p>Excel、CSV 或 POS 系統匯出的紀錄都可以。我們會先確認資料是否適合分析。</p></li>
+    <li><h3>取得專屬分析</h3><p>我們為您建立分析工具與分析報告，並說明使用方式。</p></li>
+  </ol>
+</div></section>
+
+<section class="band paper" id="pricing"><div class="wrap">
+  <p class="kick">方案與價格</p>
+  <h2>一次購買，長期掌握您的生意。</h2>
+  <p class="sub">自行更新資料，永久使用分析工具，不需支付 Letter-C 月費。</p>
+  <div class="plans">
+    <div class="plan main">
+      <h3>營運分析方案</h3>
+      <p class="for">適合想掌握日常營運表現，並取得專業分析的店家。</p>
+      <p class="amt"><span class="lab">早鳥價 · 限前 5 位付費客戶</span><span class="n">US$99</span><small>定價 US$149 · 一次付清</small></p>
+      <ul><li>專屬互動式營運報表</li><li>首次資料整理與設定</li><li>自行更新銷售資料</li><li>永久使用分析工具</li><li>基本操作說明</li><li><b>一份 AI 輔助營運分析報告</b></li></ul>
+      <p class="more">日後可依需要加購 AI 分析報告：早鳥價 US$39（限前 5 位付費客戶），定價 US$49。</p>
+      <a class="btn" href="mailto:hello@letter-c.com?subject=%E6%9F%A5%E8%A9%A2%EF%BC%9A%E7%87%9F%E9%81%8B%E5%88%86%E6%9E%90%E5%A5%97%E8%A3%9D">來信洽詢</a>
+    </div>
+    <div class="plan pro">
+      <h3>自主 AI 分析方案</h3>
+      <p class="for">適合想在日後自行使用 AI，持續分析生意的店家。</p>
+      <p class="amt"><span class="lab">早鳥價 · 限前 5 位付費客戶</span><span class="n">US$199</span><small>定價 US$249 · 一次付清</small></p>
+      <ul><li>營運分析方案的全部內容</li><li><b>協助串接您自己的 AI</b></li><li>AI 分析設定與使用說明</li><li>自行向 AI 詢問營運問題</li><li>更新資料後自行進行新分析</li></ul>
+      <p class="more">需自備 AI 帳號，相關使用費用由您自行負擔。相容性歡迎來信洽詢。</p>
+      <a class="btn line" href="mailto:hello@letter-c.com?subject=%E6%9F%A5%E8%A9%A2%EF%BC%9A%E8%87%AA%E4%B8%BB%20AI%20%E5%88%86%E6%9E%90%E5%A5%97%E8%A3%9D">來信洽詢</a>
+    </div>
+  </div>
+  <p class="foot">所有價格以美元計價。最終價格依資料複雜程度而定；第三方 AI 費用另計。永久使用指已交付的版本；後續分析、維護與升級服務不包含在一次性費用內。AI 分析結果請自行查證。</p>
+</div></section>
+
+<section class="band" id="about"><div class="wrap about">
+  <div>
+    <p class="kick">關於 Letter-C</p>
+    <h2>讓專業的商業分析，不再只是大企業的專利。</h2>
+    <p class="sub">大企業有專業的數據分析團隊，但對許多中小企業來說，聘請專職分析人員並不容易。Letter-C 運用現代數據分析技術與人工智慧，降低取得專業分析的門檻。</p>
+    <blockquote>最了解生意的人，永遠是經營者自己。科技的角色，是讓您看得更清楚、探索得更深入，做出更有根據的判斷。</blockquote>
+  </div>
+</div></section>
+
+<section class="band paper" id="faq"><div class="wrap">
+  <p class="kick">常見問題</p>
+  <h2>開始之前，您可能想知道。</h2>
+  <div class="qa">
+    <details><summary>我不懂數據分析，也可以使用嗎？</summary><p>可以。我們會說明分析工具的基本操作，您不需要具備程式設計或數據分析的知識。</p></details>
+    <details><summary>我的銷售資料會如何處理？</summary><p>在收到任何資料之前，我們會先與您確認資料的用途、處理方式及保留安排。</p></details>
+    <details><summary>我需要更換現有的 POS 系統嗎？</summary><p>不需要。服務以您現有的銷售紀錄為基礎，實際可行性取決於資料格式與完整程度。</p></details>
+    <details><summary>我的銷售資料不完整，也可以使用嗎？</summary><p>歡迎先與我們聯絡，確認現有紀錄是否足以進行分析。</p></details>
+    <details><summary>需要每月支付訂閱費嗎？</summary><p>不需要 Letter-C 月費。分析工具一次付清、永久使用，之後您可以自行更新銷售資料。如選擇串接自己的 AI，AI 帳號的費用由您自行負擔。</p></details>
+    <details><summary>可以串接哪一種 AI？</summary><p>自主 AI 分析方案可以串接您自己的 AI。實際可用的工具取決於您所在的地區與帳號類型，歡迎先來信洽詢相容性。</p></details>
+  </div>
+</div></section>
+
+<section class="band cta" id="contact"><div class="wrap cta-in">
+  <div>
+    <h2>開始建立屬於您的營業分析能力。</h2>
+    <p class="sub">歡迎來信與我們聯絡，了解這項服務是否適合您的生意。不需要先提供任何銷售資料。</p>
+    <a class="mail" href="mailto:hello@letter-c.com">hello@letter-c.com</a>
+    <p class="hint">來信時可以簡單告訴我們：公司名稱、門市數量、目前如何記錄銷售資料，以及最想了解的問題。</p>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><a class="logo" href="#top"><span class="mark">C</span>Letter-C</a><span>hello@letter-c.com · © 2026 Letter-C</span></div></footer>
+
+</body>
+</html>
