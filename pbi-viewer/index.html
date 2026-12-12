@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PBIX Viewer for Mac | Open Power BI reports on your Mac</title>
+<meta name="description" content="Open supported Microsoft Power BI reports directly on your Mac. Connect your own AI and explore your business data. No Windows. No subscription.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Letter-C"><meta property="og:title" content="PBIX Viewer for Mac | Open Power BI reports on your Mac"><meta property="og:description" content="Open supported Microsoft Power BI reports directly on your Mac. Connect your own AI and explore your business data. No Windows. No subscription."><meta property="og:url" content="https://letter-c.com/pbi-viewer/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="/assets/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta name="theme-color" content="#173349">
+<link rel="canonical" href="https://letter-c.com/pbi-viewer/"><link rel="alternate" hreflang="en" href="https://letter-c.com/pbi-viewer/"><link rel="alternate" hreflang="zh-Hant-TW" href="https://letter-c.com/zh-tw/pbi-viewer/"><link rel="alternate" hreflang="x-default" href="https://letter-c.com/pbi-viewer/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=EB+Garamond:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/pbi-viewer/pbi.css">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="/"><span class="mark">C</span>Letter-C</a>
+  <div class="links"><a href="#features">Features</a><a href="#support">Support</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/zh-tw/pbi-viewer/">繁體中文</a></div>
+  <a class="btn" href="#pricing">Pricing</a>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap hero-in">
+  <div>
+    <p class="kick">PBIX Viewer · by Letter-C</p>
+    <h1>Open Power BI reports<br>on your Mac.</h1>
+    <p class="sub">Open supported Microsoft Power BI reports directly on your Mac. Connect your own AI and explore your business data. No Windows. No subscription.</p>
+    <div class="ctas"><a class="btn" href="#pricing">Get PBIX Viewer · $29.90</a><a class="btn line" href="#demo">Watch it work</a></div>
+    <p class="motto">macOS on Apple silicon (M1 or later) · One-time purchase · 14-day money-back guarantee</p>
+  </div>
+  <div id="demo"><div class="window"><div class="bar"><i></i><i></i><i></i><span>Demo · 21 sec</span></div>
+    <video autoplay muted loop playsinline controls preload="metadata" poster="/assets/pbi-viewer/demo-poster.jpg" src="/assets/pbi-viewer/demo.mp4"></video></div>
+  <p class="cap">Screen recording of the app, using a public-domain toy-sales dataset. Repeat queries are answered from cache; the first query on a new filter can take around a second.</p></div>
+</div></header>
+
+<section class="band" id="features"><div class="wrap">
+  <p class="kick">Features</p>
+  <h2>Fast, private and simple.</h2>
+  <p class="sub">A read-only viewer. Open a report, click around, get answers.</p>
+  <div class="vals">
+    <div class="val"><h3>Fast to interact with</h3><p>Slicers, cross-filtering and date ranges respond in about a tenth of a second (median) on our reference report.<sup>1</sup></p></div>
+    <div class="val"><h3>Just open the file</h3><p>Drop a .pbix or .pbip onto the window. Nothing else to install: no Windows, no virtual machine, no server.</p></div>
+    <div class="val"><h3>Offline</h3><p>It runs on your Mac. The app itself does not upload your reports or data.</p></div>
+    <div class="val"><h3>Bring your own AI</h3><p>A built-in MCP server lets an AI assistant you choose read the report, set slicers and switch pages. Data you let an assistant read is handled under that provider's terms.</p></div>
+    <div class="val"><h3>Read-only by design</h3><p>A viewer, not an editor. Your files are not modified.</p></div>
+    <div class="val"><h3>Five languages</h3><p>English, 繁體中文, 简体中文, Español and 日本語. Follows your macOS language.</p></div>
+  </div>
+  <p class="fn"><sup>1</sup> One reference report, 163 interaction states, Apple silicon: median about 0.11 s, 90th percentile about 0.55 s, slowest 1.7 s. In the demo, repeat queries took 20–60 ms and first-time queries 0.6–1.3 s. Your reports will vary with size and complexity.</p>
+</div></section>
+
+<section class="band paper" id="support"><div class="wrap">
+  <p class="kick">What works</p>
+  <h2>What works, and what doesn't.</h2>
+  <p class="sub">PBIX Viewer reads the report and the data stored in the file, and re-draws it with its own engine. It is not a perfect copy of the original, and we say so up front.</p>
+  <div class="two">
+    <div class="box yes"><h3>Supported</h3><ul>
+      <li>.pbix files and .pbip projects or report folders</li>
+      <li>Bar, column, line, area, stacked and 100% stacked charts</li>
+      <li>Pie, donut, treemap, scatter (play axis, trend line), waterfall, gauge</li>
+      <li>KPI cards, tables, matrices, images, buttons, shapes</li>
+      <li>Slicers: list, dropdown, tiles, numeric and date range</li>
+      <li>Cross-filtering, page navigation, bookmarks</li>
+      <li>Most DAX measures; relative-date and Top N filters</li>
+      <li>Data stored in the file, as of its last refresh</li></ul></div>
+    <div class="box no"><h3>Not supported (yet)</h3><ul>
+      <li>Map visuals and custom visuals (a notice is shown instead of wrong numbers)</li>
+      <li>Row-level security (RLS) is not applied, so you would see all data</li>
+      <li>DirectQuery and live-connection reports (no stored data)</li>
+      <li>Encrypted or sensitivity-label-protected files</li>
+      <li>Calculation groups, some conditional formatting, multi-level drill-down</li>
+      <li>Refreshing data from its sources; editing or publishing reports</li>
+      <li>Intel Macs (Apple silicon only for now)</li></ul></div>
+  </div>
+  <div class="note"><strong>Please note:</strong> numbers have not yet been reconciled against Power BI Desktop for every report. Before relying on a figure for a decision, compare it with the original. Each report gets an in-app compatibility report that lists anything unsupported.</div>
+</div></section>
+
+<section class="band" id="pricing"><div class="wrap">
+  <p class="kick">Pricing</p>
+  <h2>One price. Yours to keep.</h2>
+  <div class="plan">
+    <div class="amt"><span class="n">$29.90</span><small>one-time payment · no subscription · no license keys</small></div>
+    <ul><li>PBIX Viewer for Mac (Apple silicon)</li><li>14-day money-back guarantee</li><li>Bring your own AI through MCP</li></ul>
+    <!-- TODO: replace with the Paddle checkout link once the seller account is approved -->
+    <a class="btn" href="#" aria-disabled="true">Checkout coming soon</a>
+    <p class="fn">Payments are handled by our reseller and Merchant of Record, Paddle. Taxes are added at checkout where applicable. If it doesn't work for your reports, see the <a href="/pbi-viewer/refund.html">refund policy</a>.</p>
+  </div>
+  <div class="note">Early release: this build is not yet notarized by Apple. On first launch, right-click the app, choose Open, then Open again. <span class="ph">[Remove this notice once the signed build ships]</span></div>
+</div></section>
+
+<section class="band paper" id="faq"><div class="wrap">
+  <p class="kick">FAQ</p>
+  <h2>Questions</h2>
+  <div class="qa">
+    <details><summary>Is this made by Microsoft?</summary><p>No. PBIX Viewer is an independent product and is not affiliated with, endorsed by, or sponsored by Microsoft. "Power BI" is a trademark of Microsoft Corporation, used here only to describe the file formats the app can open.</p></details>
+    <details><summary>Does it need Windows, Power BI Desktop or an account?</summary><p>No. It runs natively on macOS (Apple silicon) and needs no Microsoft account.</p></details>
+    <details><summary>Does my data leave my Mac?</summary><p>The app works offline and does not upload your reports or data. If you connect an AI assistant through MCP, that assistant (which you choose) receives whatever the tools return to it, under its own provider's terms.</p></details>
+    <details><summary>Can I edit or publish reports?</summary><p>No. It is a read-only viewer.</p></details>
+    <details><summary>Will it open my report?</summary><p>Many, but not all. Reports using map or custom visuals, DirectQuery or RLS are limited. Read the support list above first, and remember you have 14 days to ask for a full refund.</p></details>
+    <details><summary>How do I get a refund?</summary><p>Within 14 days of purchase, request it through Paddle using the link in your receipt, or email us. See the <a href="/pbi-viewer/refund.html">refund policy</a>.</p></details>
+    <details><summary>Does it work on Intel Macs, Windows or Linux?</summary><p>Not at the moment. Apple silicon Macs (M1 or later) only.</p></details>
+    <details><summary>How does the AI connection work?</summary><p>PBIX Viewer includes an MCP server that runs locally. Add it to an MCP-capable AI client and the AI can list reports, read the model, query visuals, set slicers and change pages. No AI service is included or required.</p></details>
+  </div>
+</div></section>
+<footer><div class="wrap"><a class="logo" href="/"><span class="mark">C</span>Letter-C</a>
+<div class="fl"><a href="/pbi-viewer/terms.html">Terms</a><a href="/pbi-viewer/refund.html">Refund policy</a><a href="/pbi-viewer/privacy.html">Privacy policy</a><a href="mailto:YOUR_GMAIL_ADDRESS@gmail.com">Contact</a></div>
+<span>© 2026 Letter-C</span></div>
+<div class="wrap" style="margin-top:14px"><span>PBIX Viewer is an independent product and is not affiliated with, endorsed by, or sponsored by Microsoft. Power BI is a trademark of Microsoft Corporation.</span></div></footer>
+</body></html>
