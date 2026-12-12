@@ -31,7 +31,7 @@
     <div class="steps3" role="tablist">
       <button class="step" role="tab" data-tab="1" aria-selected="true"><span class="n1">1</span><b>輕鬆打開</b><p>把 .pbix 檔拖進視窗即可。不用 Windows、虛擬機或伺服器。</p></button>
       <button class="step" role="tab" data-tab="2" aria-selected="false"><span class="n1">2</span><b>互動很快</b><p>點切片器或圖表，報表約 0.1 秒就回應（參考報表的中位數）。依報表大小而異。<sup>1</sup></p></button>
-      <button class="step" role="tab" data-tab="3" aria-selected="false"><span class="n1">3</span><b>連接你的 AI</b><p>內建本機 MCP 伺服器，讓你選擇的 AI 助理讀取報表、設定篩選。</p></button>
+      <button class="step" role="tab" data-tab="3" aria-selected="false"><span class="n1">3</span><b>連接你的 AI</b><p>內建本機 MCP 伺服器，讓你選擇的 AI 助理讀取報表、設定篩選。設定只要一分鐘：請見常見問題「怎麼連接我的 AI？」。</p></button>
     </div>
     <div class="stage" id="stage" data-tab="1"><div class="window"><div class="bar"><i></i><i></i><i></i><span id="barlabel">打開 .pbix，再點一點 · 21 秒</span></div>
       <video autoplay muted loop playsinline controls preload="metadata" style="aspect-ratio:16/9" poster="/assets/pbi-viewer/walkthrough-poster.jpg" src="/assets/pbi-viewer/walkthrough.mp4"></video></div>
@@ -105,6 +105,7 @@
     <details><summary>我的報表打得開嗎？</summary><p>很多可以，但不是全部。使用地圖或自訂視覺、DirectQuery 或 RLS 的報表會受限。請先看上方的支援清單；你也有 14 天可以申請全額退款。</p></details>
     <details><summary>怎麼退款？</summary><p>購買後 14 天內，使用收據中的連結向 Paddle 申請，或寄信給我們。請見<a href="/pbi-viewer/refund.html">退款政策</a>（英文）。</p></details>
     <details><summary>支援 Intel Mac、Windows 或 Linux 嗎？</summary><p>目前不支援，僅限 Apple 晶片 Mac（M1 或更新）。</p></details>
+    <details id="connect-ai"><summary>怎麼連接我的 AI？</summary><p>在 PBIX Viewer 選單選 File → Connect AI…，在 Claude Desktop 或 Codex 旁按「Review and add…」，確認它顯示的修改。接著完全結束並重開 Claude Desktop（Codex 則開新的工作階段）。在 PBIX Viewer 開一份報表，然後問你的 AI：“Use pbix-viewer to list the open reports.”。連線在你的 Mac 本機進行；你選擇的 AI 服務會收到它的工具回傳的內容。（App 介面為英文選項名稱）</p></details>
     <details><summary>AI 連線怎麼運作？</summary><p>PBIX Viewer 內建在本機執行的 MCP 伺服器。把它加入支援 MCP 的 AI 用戶端，AI 就能列出報表、讀取資料模型、查詢視覺、設定切片器與切換頁面。產品不附帶、也不要求任何 AI 服務。</p></details>
   </div>
 </div></section>
