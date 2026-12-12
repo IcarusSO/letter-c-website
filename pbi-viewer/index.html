@@ -24,22 +24,26 @@
     <p class="kick">PBIX Viewer · by Letter-C</p>
     <h1>Open Power BI reports<br>on your Mac.</h1>
     <p class="sub">Open supported Microsoft Power BI reports directly on your Mac. Connect your own AI and explore your business data. No Windows. No subscription.</p>
-    <p class="sub" style="margin-top:14px;color:var(--ink)"><strong>Fast to interact with.</strong> On our reference report, the median click responds in about 0.1 seconds.<sup>1</sup> Speed varies with report size.</p>
     <div class="ctas"><a class="btn" href="#pricing">Get PBIX Viewer · $29.90</a><a class="btn line" href="#demo">Watch it work</a></div>
     <p class="motto">macOS on Apple silicon (M1 or later) · One-time purchase · 14-day money-back guarantee</p>
   </div>
-  <div id="demo"><div class="window"><div class="bar"><i></i><i></i><i></i><span>Opening a .pbix · 22 sec</span></div>
-    <video autoplay muted loop playsinline controls preload="metadata" style="aspect-ratio:1920/1160" poster="/assets/pbi-viewer/open-pbix-poster.jpg" src="/assets/pbi-viewer/open-pbix.mp4"></video></div>
-  <p class="cap">Screen recording of the app opening a .pbix file on a Mac, using a public-domain toy-sales dataset. The first open converts the file and takes a few seconds; later opens are faster.</p></div>
+  <div id="demo">
+    <div class="steps3" role="tablist">
+      <button class="step" role="tab" data-tab="1" aria-selected="true"><span class="n1">1</span><b>Easy to open</b><p>Drop a .pbix file onto the window. No Windows, no virtual machine, no server.</p></button>
+      <button class="step" role="tab" data-tab="2" aria-selected="false"><span class="n1">2</span><b>Fast to interact</b><p>Click a slicer or chart and the report responds in about 0.1 seconds (median, reference report). Varies with report size.<sup>1</sup></p></button>
+      <button class="step" role="tab" data-tab="3" aria-selected="false"><span class="n1">3</span><b>Works with your AI</b><p>A built-in local MCP server lets the AI assistant you choose read the report and set filters.</p></button>
+    </div>
+    <div class="stage" id="stage" data-tab="1"><div class="window"><div class="bar"><i></i><i></i><i></i><span id="barlabel">Opening a .pbix · 22 sec</span></div>
+      <video autoplay muted loop playsinline controls preload="metadata" style="aspect-ratio:1920/1160" poster="/assets/pbi-viewer/open-pbix-poster.jpg" src="/assets/pbi-viewer/open-pbix.mp4"></video>
+      <div class="soon"><strong>Works with your AI.</strong> PBIX Viewer includes a local MCP server, so an AI assistant of your choice can list reports, read the model, query visuals, set slicers and switch pages. You choose the AI; none is included. Demo coming soon.</div></div>
+      <p class="cap" id="cap">Screen recording of the app opening a .pbix file on a Mac, using a public-domain toy-sales dataset. The first open converts the file and takes a few seconds; later opens are faster.</p></div>
+  </div>
 </header>
 
 <section class="band" id="features"><div class="wrap">
   <p class="kick">Features</p>
   <h2>Fast, private and simple.</h2>
   <p class="sub">A read-only viewer. Open a report, click around, get answers.</p>
-  <div class="window" style="max-width:1000px;margin-top:36px"><div class="bar"><i></i><i></i><i></i><span>Click and watch it respond · 21 sec</span></div>
-    <video muted loop playsinline controls preload="none" poster="/assets/pbi-viewer/demo-poster.jpg" src="/assets/pbi-viewer/demo.mp4"></video></div>
-  <p class="cap">Screen recording, public-domain toy-sales dataset. Repeat queries are answered from cache; the first query on a new filter can take around a second.</p>
   <div class="vals">
     <div class="val"><h3>Fast to interact with</h3><p>Slicers, cross-filtering and date ranges respond in about a tenth of a second (median) on our reference report.<sup>1</sup></p></div>
     <div class="val"><h3>Just open the file</h3><p>Drop a .pbix file onto the window. Nothing else to install: no Windows, no virtual machine, no server.</p></div>
@@ -109,4 +113,14 @@
 <div class="fl"><a href="/pbi-viewer/terms.html">Terms</a><a href="/pbi-viewer/refund.html">Refund policy</a><a href="/pbi-viewer/privacy.html">Privacy policy</a><a href="mailto:hello@letter-c.com">Contact</a></div>
 <span>© 2026 Letter-C</span></div>
 <div class="wrap" style="margin-top:14px"><span>PBIX Viewer is an independent product and is not affiliated with, endorsed by, or sponsored by Microsoft. Power BI is a trademark of Microsoft Corporation.</span></div></footer>
+<script>
+(function(){var st=document.getElementById('stage'),v=st.querySelector('video'),cap=document.getElementById('cap'),bar=document.getElementById('barlabel'),btns=document.querySelectorAll('.step');
+var T={1:{src:'/assets/pbi-viewer/open-pbix.mp4',poster:'/assets/pbi-viewer/open-pbix-poster.jpg',ar:'1920/1160',bar:"Opening a .pbix · 22 sec",cap:"Screen recording of the app opening a .pbix file on a Mac, using a public-domain toy-sales dataset. The first open converts the file and takes a few seconds; later opens are faster."},
+2:{src:'/assets/pbi-viewer/demo.mp4',poster:'/assets/pbi-viewer/demo-poster.jpg',ar:'16/10',bar:"Click and watch it respond · 21 sec",cap:"Screen recording, public-domain toy-sales dataset. Repeat queries are answered from cache; the first query on a new filter can take around a second."},
+3:{bar:"Works with your AI",cap:"Demo coming soon."}};
+function sel(n){var t=T[n];st.setAttribute('data-tab',n);btns.forEach(function(b){b.setAttribute('aria-selected',b.dataset.tab==n)});bar.textContent=t.bar;cap.textContent=t.cap;
+if(n!=3){v.setAttribute('poster',t.poster);v.style.aspectRatio=t.ar;v.src=t.src;v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});}else{v.pause();}}
+btns.forEach(function(b){b.addEventListener('click',function(){sel(b.dataset.tab)})});
+})();
+</script>
 </body></html>
