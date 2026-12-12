@@ -92,5 +92,5 @@ footer a{color:var(--muted)}
 .step[aria-selected=true]{box-shadow:0 0 0 2px var(--navy)}
 .stage{margin-top:20px}
 .stage .soon{display:none;padding:56px 28px;text-align:center;color:var(--muted);background:var(--paper)}
-.stage[data-tab="3"] video{display:none}.stage[data-tab="3"] .soon{display:block}
+
 @media(max-width:900px){.steps3{grid-template-columns:minmax(0,1fr)}}

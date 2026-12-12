@@ -33,10 +33,9 @@
       <button class="step" role="tab" data-tab="2" aria-selected="false"><span class="n1">2</span><b>互動很快</b><p>點切片器或圖表，報表約 0.1 秒就回應（參考報表的中位數）。依報表大小而異。<sup>1</sup></p></button>
       <button class="step" role="tab" data-tab="3" aria-selected="false"><span class="n1">3</span><b>連接你的 AI</b><p>內建本機 MCP 伺服器，讓你選擇的 AI 助理讀取報表、設定篩選。</p></button>
     </div>
-    <div class="stage" id="stage" data-tab="1"><div class="window"><div class="bar"><i></i><i></i><i></i><span id="barlabel">打開 .pbix · 22 秒</span></div>
-      <video autoplay muted loop playsinline controls preload="metadata" style="aspect-ratio:1920/1160" poster="/assets/pbi-viewer/open-pbix-poster.jpg" src="/assets/pbi-viewer/open-pbix.mp4"></video>
-      <div class="soon"><strong>連接你的 AI。</strong>PBIX Viewer 內建本機 MCP 伺服器，讓你選擇的 AI 助理列出報表、讀取資料模型、查詢視覺、設定切片器與切換頁面。AI 由你自己選擇，產品不附帶。示範即將推出。</div></div>
-      <p class="cap" id="cap">在 Mac 上打開 .pbix 檔的實際螢幕錄影，使用公有領域的玩具銷售資料集。第一次開檔需要轉換，約幾秒；之後再開會更快。（介面為英文）</p></div>
+    <div class="stage" id="stage" data-tab="1"><div class="window"><div class="bar"><i></i><i></i><i></i><span id="barlabel">打開 .pbix，再點一點 · 21 秒</span></div>
+      <video autoplay muted loop playsinline controls preload="metadata" style="aspect-ratio:16/9" poster="/assets/pbi-viewer/walkthrough-poster.jpg" src="/assets/pbi-viewer/walkthrough.mp4"></video></div>
+      <p class="cap" id="cap">App 的螢幕錄影，使用公有領域的玩具銷售資料集：打開 .pbix 檔，再點切片器與圖表。第一次開檔需要轉換，約幾秒；重複的查詢由快取回應，換新篩選的第一次查詢可能需要約一秒。（介面為英文）</p></div>
   </div>
 </header>
 
@@ -115,12 +114,17 @@
 <div class="wrap" style="margin-top:14px"><span>PBIX Viewer 是獨立產品，與 Microsoft 沒有關聯，也未獲其背書或贊助。Power BI 是 Microsoft Corporation 的商標。</span></div></footer>
 <script>
 (function(){var st=document.getElementById('stage'),v=st.querySelector('video'),cap=document.getElementById('cap'),bar=document.getElementById('barlabel'),btns=document.querySelectorAll('.step');
-var T={1:{src:'/assets/pbi-viewer/open-pbix.mp4',poster:'/assets/pbi-viewer/open-pbix-poster.jpg',ar:'1920/1160',bar:"打開 .pbix · 22 秒",cap:"在 Mac 上打開 .pbix 檔的實際螢幕錄影，使用公有領域的玩具銷售資料集。第一次開檔需要轉換，約幾秒；之後再開會更快。（介面為英文）"},
-2:{src:'/assets/pbi-viewer/demo.mp4',poster:'/assets/pbi-viewer/demo-poster.jpg',ar:'16/10',bar:"點一下，看它反應 · 21 秒",cap:"螢幕錄影，公有領域的玩具銷售資料集。重複的查詢由快取回應；換一個新篩選的第一次查詢，可能需要約一秒。"},
-3:{bar:"連接你的 AI",cap:"示範即將推出。"}};
-function sel(n){var t=T[n];st.setAttribute('data-tab',n);btns.forEach(function(b){b.setAttribute('aria-selected',b.dataset.tab==n)});bar.textContent=t.bar;cap.textContent=t.cap;
-if(n!=3){v.setAttribute('poster',t.poster);v.style.aspectRatio=t.ar;v.src=t.src;v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});}else{v.pause();}}
-btns.forEach(function(b){b.addEventListener('click',function(){sel(b.dataset.tab)})});
+var W='/assets/pbi-viewer/walkthrough.mp4',A='/assets/pbi-viewer/ai-demo-short.mp4',CH=10.6;
+var T={1:{src:W,poster:'/assets/pbi-viewer/walkthrough-poster.jpg',at:0,bar:"打開 .pbix，再點一點 · 21 秒",cap:"App 的螢幕錄影，使用公有領域的玩具銷售資料集：打開 .pbix 檔，再點切片器與圖表。第一次開檔需要轉換，約幾秒；重複的查詢由快取回應，換新篩選的第一次查詢可能需要約一秒。（介面為英文）"},
+2:{src:W,poster:'/assets/pbi-viewer/walkthrough-poster.jpg',at:CH,bar:"打開 .pbix，再點一點 · 21 秒",cap:"App 的螢幕錄影，使用公有領域的玩具銷售資料集：打開 .pbix 檔，再點切片器與圖表。第一次開檔需要轉換，約幾秒；重複的查詢由快取回應，換新篩選的第一次查詢可能需要約一秒。（介面為英文）"},
+3:{src:A,poster:'/assets/pbi-viewer/ai-demo-short-poster.jpg',at:0,bar:"連接你的 AI · 14 秒",cap:"螢幕錄影：以 Claude 桌面版作為 AI 用戶端的例子，透過本機 MCP 伺服器連接 PBIX Viewer，左邊報表跟著 AI 的操作變化。Claude 是 Anthropic 的產品，PBIX Viewer 與 Anthropic、Microsoft 沒有關聯。（介面為英文）"}};
+var cur=1;var AR={1:'16/9',2:'16/9',3:'1920/818'};
+function mark(n){btns.forEach(function(b){b.setAttribute('aria-selected',b.dataset.tab==n)});}
+function sel(n){var t=T[n],same=v.getAttribute('src')==t.src;cur=n;st.setAttribute('data-tab',n);v.style.aspectRatio=AR[n];mark(n);bar.textContent=t.bar;cap.textContent=t.cap;
+if(!same){v.setAttribute('poster',t.poster);v.src=t.src;v.load();v.addEventListener('loadedmetadata',function f(){v.removeEventListener('loadedmetadata',f);v.currentTime=t.at;var p=v.play();if(p&&p.catch)p.catch(function(){});});}
+else{v.currentTime=t.at;var p=v.play();if(p&&p.catch)p.catch(function(){});}}
+btns.forEach(function(b){b.addEventListener('click',function(){sel(+b.dataset.tab)})});
+v.addEventListener('timeupdate',function(){if(v.getAttribute('src')!=W)return;var n=v.currentTime>=CH?2:1;if(n!=cur){cur=n;mark(n);}});
 })();
 </script>
 </body></html>
